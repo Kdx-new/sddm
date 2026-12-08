@@ -1,14 +1,7 @@
 {
   "source": "https://www.ccmn.cn/priceinfo/",
-  "timestamp": "2026-12-07T02:35:29.027086+00:00",
+  "timestamp": "2026-12-08T02:26:18.402419+00:00",
   "data": [
-    {
-      "product": "A00铝",
-      "date": "2026-11-30",
-      "price": 22890.0,
-      "unit": "元/吨",
-      "change": -70
-    },
     {
       "product": "A00铝",
       "date": "2026-12-02",
@@ -29,6 +22,13 @@
       "price": 22410.0,
       "unit": "元/吨",
       "change": -230
+    },
+    {
+      "product": "A00铝",
+      "date": "2026-12-07",
+      "price": 21960.0,
+      "unit": "元/吨",
+      "change": -450
     },
     {
       "product": "A00铝",
